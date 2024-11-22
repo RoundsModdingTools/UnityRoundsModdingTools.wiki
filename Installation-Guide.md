@@ -16,6 +16,7 @@ Once the **Unity Rounds Modding Tools** is installed, you will see a popup with 
 - Click **Yes** to allow the plugin to use its own `CsprojPostprocessor`.
 - Click **No** to continue using the original `CsprojPostprocessor`.  
     _Note: Selecting **No** will disable certain features, such as access to the `CsprojPostprocessor` settings GUI._
+---
 ### Additional Setup for Users Who Clicked **Yes**
 
 If you clicked **Yes** and have already created mods in Unity, follow these steps to set up the plugin:
