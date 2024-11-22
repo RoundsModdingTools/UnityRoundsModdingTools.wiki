@@ -32,7 +32,7 @@ If you clicked **Yes** and have already created mods in Unity, follow these step
 2. **Create `ModInfo` Scriptable Objects**
     - For each of your mods, create a `ModInfo` scriptable object from the `Unity Rounds Modding Tools/Mod Info` menu.
     - Fill in the fields of the `ModInfo` object.
-        - It is recommended to ensure the fields match the corresponding entries in your `manifest.json` file.  _[Learn more about the capabilities of `ModInfo` objects.](https://github.com/RoundsModdingTools/UnityRoundsModdingTools/wiki/Tools/ModInfo-Scriptable-Object-and-Publish)_
+        - It is recommended to ensure the fields match the corresponding entries in your `manifest.json` file.  _[Learn more about the capabilities of `ModInfo` objects.](https://github.com/RoundsModdingTools/UnityRoundsModdingTools/wiki/ModInfo-Scriptable-Object-and-Publish)_
 
 ---
 ## Finalizing Your Setup
