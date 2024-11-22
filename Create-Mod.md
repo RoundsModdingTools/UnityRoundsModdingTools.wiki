@@ -1,12 +1,8 @@
 The **Create Mod** tool simplifies the process of setting up a new mod by using a mod template.
-
----
 ## **Accessing Create Mod Window**
 
 To open the **Create Mod Window**, navigate to:  
 `Unity Rounds Modding Tools => Create Mod`
-
----
 ## **Create Mod Fields**
 
 ### **1. Mod ID**
@@ -28,8 +24,6 @@ To open the **Create Mod Window**, navigate to:
 
 ### **5. Precompiled Assemblies**
 - Specifies the **Precompiled Assemblies** for your mod's **Assembly Definition** file.
-
----
 ## **Creating the Mod**
 
 Once you have completed all the fields above, click the **Create Mod** button. The tool will use the default mod template ([UnityRoundsModTemplate](https://github.com/RoundsModdingTools/UnityRoundsModTemplate)) to generate your mod structure.
