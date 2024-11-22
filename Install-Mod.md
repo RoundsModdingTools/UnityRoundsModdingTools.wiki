@@ -1,12 +1,8 @@
 The **Create Mod** tool simplifies the process of installing mods into your Unity project. This tool is designed to handle both Visual Studio projects and GitHub repositories, converting them as needed for use within Unity.
-
----
 ## **Accessing Install Mod Window**
 
 To open the **Install Mod Window**, navigate to:  
 `Unity Rounds Modding Tools => Install Mod`
-
----
 ## **Features**
 
 ### **1. Install Mods**
