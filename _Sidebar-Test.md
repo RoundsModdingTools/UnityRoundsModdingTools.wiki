@@ -1,1 +1,0 @@
-https://github.com/RoundsModdingTools/UnityRoundsModdingTools/wiki/AssetBundle-Loader
