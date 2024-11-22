@@ -12,8 +12,6 @@ You can create a **ModInfo** scriptable object from:
 ### **Recommendation**
 
 Ensure that the fields in your **ModInfo** object match the entries in your `manifest.json` file to avoid inconsistencies during publishing.
-
----
 ## **Publish**
 
 The **Publish** option simplifies the process of packaging and preparing your mods for distribution. Here's how it works:
