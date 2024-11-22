@@ -1,12 +1,8 @@
 The **Mods List** tool is a utility in the **Unity Rounds Modding Tools** that provides an easy way to view, manage, and delete mods within your Unity project.
-
----
 ## **Accessing the Mods List Window**
 
 To open the **Mods List Window**, navigate to:  
 `Unity Rounds Modding Tools => Mods List`
-
----
 ## **Features**
 
 ### **1. Displaying Mods**
