@@ -1,12 +1,8 @@
 The **AssetBundle Loader** tool allows you to load assets from other mods. While you might not use this tool frequently since most mod assets are often available in their respective GitHub repositories.
-
----
 ## **Accessing AssetBundle Loader Window**
 
 To open the **AssetBundle Loader Window**, navigate to:  
 `Unity Rounds Modding Tools => AssetBundle Loader`
-
----
 ## **How to Use the AssetBundle Loader**
 
 1. **Select the AssetBundle**
